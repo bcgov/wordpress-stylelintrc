@@ -9,6 +9,6 @@
   "author": "Michael Haswell",
   "license": "ISC",
   "dependencies": {
-    "@wordpress/stylelint-config": "^21"
+    "@wordpress/stylelint-config": "^28"
   }
 }
